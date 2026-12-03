@@ -18,6 +18,7 @@ Electrical Engineering **graduate** (B.Sc., VLSI specialization) from Shenkar Co
   - [Lab04 – UART TX Controller](https://github.com/Aradgr12/Chip-Design-Verification-Labs/tree/main/Lab04-UART-TX-Controller) – FSM-based transmitter with debounced button and configurable patterns
   - [Lab05 – UART TRX Controller](https://github.com/Aradgr12/Chip-Design-Verification-Labs/tree/main/Lab05-UART-TRX-Controller) – full-duplex-ready TX/RX with 16x oversampling, message parser and self-checking SystemVerilog testbenches
   - [Lab07 – Register Files & DDS PWM](https://github.com/Aradgr12/Chip-Design-Verification-Labs/tree/main/Lab07-Register-Files-and-DDS-PWM) – four UART-controlled register files (read/write, counters, SW reset and enable) and a DDS driving breath / rainbow RGB patterns; joint project
+  - [Lab08 – Image Transfer over UART with FIFO Back-Pressure](https://github.com/Aradgr12/Chip-Design-Verification-Labs/tree/main/Lab08-Image-UART-FIFO-Back-Pressure) – 256×256 RGB image from Block RAM ROM to the PC, 8-word FIFO, RTS/CTS flow control (lossless up to 12 Mbps) and class-based SystemVerilog testbenches with SVA; joint project
 - **[mips-interrupt-rtl](https://github.com/Aradgr12/mips-interrupt-rtl)** – Interrupt / ISR extension to a single-cycle MIPS processor, with EPC logic and testbench (course project)
 - **[NEXYS-A7-ALU](https://github.com/Aradgr12/NEXYS-A7-ALU)** – 6-operation ALU on FPGA with a debounce FSM, 2-FF synchronizer, double-dabble BCD conversion and per-module testbenches (Verilog, Vivado, Nexys A7)
 
