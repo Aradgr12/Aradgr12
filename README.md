@@ -23,6 +23,15 @@ Electrical Engineering **graduate** (B.Sc., VLSI specialization) from Shenkar Co
 - **[mips-interrupt-rtl](https://github.com/Aradgr12/mips-interrupt-rtl)** – Interrupt / ISR extension to a single-cycle MIPS processor, with EPC logic and testbench (course project)
 - **[NEXYS-A7-ALU](https://github.com/Aradgr12/NEXYS-A7-ALU)** – 6-operation ALU on FPGA with a debounce FSM, 2-FF synchronizer, double-dabble BCD conversion and per-module testbenches (Verilog, Vivado, Nexys A7)
 
+## LinkedIn series – Hardware Meets Real Life
+
+A post series that explains digital design concepts through everyday situations:
+
+- [Episode 1 – Mealy vs. Moore](https://lnkd.in/p/dwigcr9u) – explaining the difference between the two state machines through a household routine
+- [Episode 2 – Setup and Hold](https://lnkd.in/p/dwigcr9u) – why you need 30 photos to get one good couple shot, and what it has to do with flip-flop timing
+
+[All posts →](https://www.linkedin.com/in/arad-greenshtein-214022338/recent-activity/all/)
+
 ## Tools & skills
 
 - **HDL:** Verilog, SystemVerilog 
