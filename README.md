@@ -13,12 +13,12 @@ Electrical Engineering **graduate** (B.Sc., VLSI specialization) from Shenkar Co
 ## Featured projects
 
 - **[Chip-Design-Verification-Labs](https://github.com/Aradgr12/Chip-Design-Verification-Labs)** – Labs from the Google x NVIDIA program (SystemVerilog, Vivado, Nexys A7). Highlights:
+  - [Lab11 – APB Master and Slave for RGF Access](https://github.com/Aradgr12/Chip-Design-Verification-Labs/tree/main/Lab11-APB-Master-and-Slave-for-RGF-Access) – APB master FSM inside the sequencer, address decoder and register files as APB completers across two clock domains, glitch-free PLL / system clock select, UVM and class-based testbenches, board test at 8 Mbps.
   - [Lab09 – Async FIFO with Flow-Control Back-Pressure](https://github.com/Aradgr12/Chip-Design-Verification-Labs/tree/main/Lab09-Async-FIFO-Flow-Control-Back-Pressure) – two clock domains, Gray-code async FIFO, synchronizers and a 4-phase handshake, SVA and coverage
   - [Lab08 – Image Transfer over UART with FIFO Back-Pressure](https://github.com/Aradgr12/Chip-Design-Verification-Labs/tree/main/Lab08-Image-UART-FIFO-Back-Pressure) – Block RAM ROM to PC, RTS/CTS flow control (lossless up to 12 Mbps), class-based testbenches
   - [Lab05 – UART TRX Controller](https://github.com/Aradgr12/Chip-Design-Verification-Labs/tree/main/Lab05-UART-TRX-Controller) – TX/RX with 16x oversampling, message parser, self-checking testbenches
   - All labs are listed in the [repo README](https://github.com/Aradgr12/Chip-Design-Verification-Labs#readme)
-- **[mips-interrupt-rtl](https://github.com/Aradgr12/mips-interrupt-rtl)** – Interrupt / ISR extension to a single-cycle MIPS processor, with EPC logic and testbench (course project)
-- **[NEXYS-A7-ALU](https://github.com/Aradgr12/NEXYS-A7-ALU)** – 6-operation ALU on FPGA with a debounce FSM, 2-FF synchronizer, double-dabble BCD conversion and per-module testbenches (Verilog, Vivado, Nexys A7)
+  - 
 ## LinkedIn series – Hardware Meets Real Life
 
 A post series that explains digital design concepts through everyday situations:
