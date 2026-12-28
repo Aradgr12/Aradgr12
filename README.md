@@ -25,6 +25,7 @@ A post series that explains digital design concepts through everyday situations:
 
 - [Episode 1 – Mealy vs. Moore](https://lnkd.in/p/dwigcr9u) – explaining the difference between the two state machines through a household routine
 - [Episode 2 – Setup and Hold](https://lnkd.in/p/dwigcr9u) – why you need 30 photos to get one good couple shot, and what it has to do with flip-flop timing
+- [Episode 3 – Arbiter](LINK) – why her mom always gets the grant and I don't: fixed priority, preemption, lock and round-robin, with my own SystemVerilog arbiter and Vivado waveforms
 
 [All posts →](https://www.linkedin.com/in/arad-greenshtein-214022338/recent-activity/all/)
 
